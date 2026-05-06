@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стеганографія тексту</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Обрати спосіб приховування</h2>
+    <div class="methods">
+        <label><input type="radio" name="method" value="zero"> Символи нульової ширини</label>
+        <label><input type="radio" name="method" value="case"> Зміна регістру літер</label>
+        <label><input type="radio" name="method" value="space"> Маніпуляція пробілами</label>
+        <label><input type="radio" name="method" value="color"> Зміна кольору шрифту</label>
+    </div>
+
+    <h2>Шифрування</h2>
+    <div class="row">
+        <div class="col">
+            <label>Секретне повідомлення</label>
+            <input type="text" id="secretText">
+        </div>
+        <div class="col">
+            <label>Текст-контейнер</label>
+            <textarea id="containerText"></textarea>
+        </div>
+    </div>
+    <button id="encodeBtn">Зашифрувати</button>
+
+    <h2>Розшифрування</h2>
+    <div class="file-input">
+        <input type="file" id="fileInput">
+        <button id="decodeBtn">Розшифрувати</button>
+    </div>
+
+    <h2>Проміжні результати</h2>
+    <div id="intermediate" class="output"></div>
+
+    <h2>Результат</h2>
+    <div id="result" class="output"></div>
+
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
+
+

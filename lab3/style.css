@@ -1,0 +1,85 @@
+body {
+  background: #f4f6f9;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 10px;
+}
+
+h2 {
+  margin-top: 25px;
+  color: #333;
+}
+
+.methods label {
+  display: block;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #4caf50;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.col {
+  flex: 1;
+  min-width: 250px;
+}
+
+.output {
+  background: #f9fafb;
+  border: 1px dashed #ccc;
+  padding: 15px;
+  border-radius: 6px;
+  min-height: 60px;
+  white-space: pre-wrap;
+  overflow-wrap: break-word; 
+}
+
+.file-input {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.file-input input {
+  flex: 1;
+}
